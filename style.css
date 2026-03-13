@@ -1,0 +1,79 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #cccccc;
+}
+
+header {
+    background: #4a4a4a;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    transition: color 0.3s;
+}
+
+header h1:hover {
+    color: #ffffff;
+}
+
+nav a {
+    color: #cccccc;
+    text-decoration: none;
+    padding: 10px 20px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+footer {
+    background: #4a4a4a;
+    padding: 10px 0;
+    text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+    header h1 {
+        font-size: 2em;
+    }
+}
+
+/* Smooth animations */
+.button {
+    background-color: #4a4a4a;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #cccccc;
+}
+
+/* Layout for the landing page */
+.landing-page {
+    text-align: center;
+    padding: 50px 20px;
+}
